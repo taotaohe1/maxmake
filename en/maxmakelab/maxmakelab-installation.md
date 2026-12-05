@@ -35,29 +35,31 @@ MaxmakeLab is an intelligent control software designed specifically for HiMill s
 ## 📥 Software Download
 You can download MaxmakeLab software through the following links. Choose the appropriate version according to your operating system and needs:
 
-> ℹ️ **Version 0.9.25 Update**:
-> 1. Added the AI Agent Chat feature (currently supports basic element creation only; you need to add your own API)
-> 2. Node editing now auto-merges nodes when moved, and supports disconnecting nodes and erasing nodes or paths
-> 3. Added double-click secondary editing for toolpaths
-> 4. Added a function to remove overlapping elements (select the overlapping elements first)
-> 5. Added the star element
-> 6. Double-click node editing now supports shapes created by Boolean operations
-> 7. Added corner radius, number of sides, ratio, start angle, sweep angle, and other parameters to the floating parameter panel
+> ℹ️ **Version 0.9.26 Update**:
+> 1. Added "Convert to Curves" and "Compound Vector" to the drawing area right-click menu
+> 2. Added ruler guides (with snapping support)
+> 3. Improved the curve quality of image vectorization
+> 4. Added an output toggle for laser layers
+> 5. Added toolpath editing in the right-click menu
+> 6. Fixed panel highlight flickering when repeatedly clicking in 3D simulation
+> 7. Improved double-click secondary editing of circular text
+> 8. Added center alignment
+> 9. Added corner rounding in node editing
 > 
 > If you encounter any software issues, please contact us in the Discord software feedback channel. We will actively consider your suggestions and fix issues promptly: [Discord](https://discord.gg/u9XkszV3Mj)
 > {.is-info}
 
-### Latest Version (v0.9.25)
+### Latest Version (v0.9.26)
+**[MaxmakeLab Software Download Link (Windows)](https://assets.maxmake.com/Maxmakelab/software/MaxmakeLAB_v0.9.26.exe)**
+**[MaxmakeLab Software Download Link (macOS)](https://assets.maxmake.com/Maxmakelab/software/MaxmakeLAB_v0.9.26.dmg)**
+
+### Previous Version (v0.9.25)
 **[MaxmakeLab Software Download Link (Windows)](https://assets.maxmake.com/Maxmakelab/software/MaxmakeLAB_v0.9.25.exe)**
 **[MaxmakeLab Software Download Link (macOS)](https://assets.maxmake.com/Maxmakelab/software/MaxmakeLAB_v0.9.25.dmg)**
 
 ### Previous Version (v0.9.24)
 **[MaxmakeLab Software Download Link (Windows)](https://assets.maxmake.com/Maxmakelab/software/MaxmakeLAB_v0.9.24.exe)**
 **[MaxmakeLab Software Download Link (macOS)](https://assets.maxmake.com/Maxmakelab/software/MaxmakeLAB_v0.9.24.dmg)**
-
-### Previous Version (v0.9.23)
-**[MaxmakeLab Software Download Link (Windows)](https://assets.maxmake.com/Maxmakelab/software/MaxmakeLAB_v0.9.23.exe)**
-**[MaxmakeLab Software Download Link (macOS)](https://assets.maxmake.com/Maxmakelab/software/MaxmakeLAB_v0.9.23.dmg)**
 
 > Recommendation: Please always download the latest version of the software for the best functional experience and stability.
 {.is-info}

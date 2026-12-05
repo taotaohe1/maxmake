@@ -33,29 +33,31 @@ MaxmakeLab是一款专为HiMill系列CNC设备设计的智能控制软件，提�
 ## 📥 软件下载
 您可以通过以下链接下载MaxmakeLab软件，根据您的操作系统和需要选择相应版本：
 
-> ℹ️ **0.9.25软件版本更新内容**：
-> 1. 添加 AI Agent 的 Chat 功能（当前只支持基础图元创建，需要自行添加 API）
-> 2. 节点编辑中添加移动节点自动熔接、断开节点、擦除节点或路径
-> 3. 添加刀具路径双击二次编辑
-> 4. 添加移除重叠图元功能（需先选中重叠图元）
-> 5. 添加星形图元
-> 6. 双击节点编辑支持布尔运算后的图形
-> 7. 参数浮层面板添加圆角、边数、比例、开始角度、扫掠角度等参数
+> ℹ️ **0.9.26软件版本更新内容**：
+> 1. 添加绘图区右键菜单转曲、复合矢量功能
+> 2. 添加标尺参考线功能（支持捕捉）
+> 3. 优化图像矢量化曲线质量
+> 4. 添加激光图层输出开关功能
+> 5. 添加刀具路径右键菜单编辑功能
+> 6. 优化 3D 仿真重复点击面板高亮闪烁
+> 7. 优化环形文字双击二次编辑
+> 8. 添加中心对齐功能
+> 9. 添加节点编辑圆角功能
 > 
 > 有任何软件问题，可在Discord软件反馈专区内联系我们。我们会积极参考大家的建议并及时修复问题：[Discord](https://discord.gg/u9XkszV3Mj)
 > {.is-info}
 
-### 最新版本 (v0.9.25)
+### 最新版本 (v0.9.26)
+**[MaxmakeLab 软件下载链接(Windows)](https://assets.maxmake.com/Maxmakelab/software/MaxmakeLAB_v0.9.26.exe)**
+**[MaxmakeLab 软件下载链接(macOS)](https://assets.maxmake.com/Maxmakelab/software/MaxmakeLAB_v0.9.26.dmg)**
+
+### 历史版本 (v0.9.25)
 **[MaxmakeLab 软件下载链接(Windows)](https://assets.maxmake.com/Maxmakelab/software/MaxmakeLAB_v0.9.25.exe)**
 **[MaxmakeLab 软件下载链接(macOS)](https://assets.maxmake.com/Maxmakelab/software/MaxmakeLAB_v0.9.25.dmg)**
 
 ### 历史版本 (v0.9.24)
 **[MaxmakeLab 软件下载链接(Windows)](https://assets.maxmake.com/Maxmakelab/software/MaxmakeLAB_v0.9.24.exe)**
 **[MaxmakeLab 软件下载链接(macOS)](https://assets.maxmake.com/Maxmakelab/software/MaxmakeLAB_v0.9.24.dmg)**
-
-### 历史版本 (v0.9.23)
-**[MaxmakeLab 软件下载链接(Windows)](https://assets.maxmake.com/Maxmakelab/software/MaxmakeLAB_v0.9.23.exe)**
-**[MaxmakeLab 软件下载链接(macOS)](https://assets.maxmake.com/Maxmakelab/software/MaxmakeLAB_v0.9.23.dmg)**
 
 > 建议：请始终下载最新版本的软件，以获得最佳的功能体验和稳定性。
 {.is-info}
