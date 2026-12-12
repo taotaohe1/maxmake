@@ -33,31 +33,31 @@ MaxmakeLabは、HiMillシリーズCNC機器専用に設計されたインテリ�
 ## 📥 ソフトウェアのダウンロード
 以下のリンクからMaxmakeLabソフトウェアをダウンロードすることができます。お使いのオペレーティングシステムとニーズに応じて適切なバージョンを選択してください：
 
-> ℹ️ **バージョン0.9.26更新内容**：
-> 1. 描画エリアの右クリックメニューに「曲線に変換」「複合ベクター」機能を追加
-> 2. ルーラーガイド機能を追加（スナップ対応）
-> 3. 画像ベクター化の曲線品質を最適化
-> 4. レーザーレイヤーの出力オン/オフ機能を追加
-> 5. ツールパスの右クリックメニュー編集機能を追加
-> 6. 3Dシミュレーションでパネルを繰り返しクリックした際のハイライト点滅を最適化
-> 7. 円形テキストのダブルクリックによる二次編集を最適化
-> 8. 中央揃え機能を追加
-> 9. ノード編集の角丸機能を追加
+> ℹ️ **バージョン0.9.27更新内容**：
+> 1. 輪郭フライス加工のブリッジ機能を追加
+> 2. 鉛筆描画機能を追加
+> 3. テキスト編集関連の問題を修正
+> 4. ツールパスエリア関連機能を最適化
+> 5. シミュレーション関連機能を最適化
+> 6. 可変ストローク機能を追加
+> 7. V字彫りツールパス生成を追加
+> 8. ドリル加工ツールパス生成を追加：現時点では一発穴あけのみ対応し、ピークドリル加工は未対応です
+> 9. ポケット加工ツールパス関連の問題を修正
 > 
 > ソフトウェアの問題がある場合は、Discordのソフトウェアフィードバック専用チャンネルでお問い合わせください。皆様のご意見を積極的に参考にし、問題を速やかに修正いたします：[Discord](https://discord.gg/u9XkszV3Mj)
 > {.is-info}
 
-### 最新バージョン（v0.9.26）
+### 最新バージョン（v0.9.27）
+**[MaxmakeLabソフトウェアダウンロードリンク(Windows)](https://assets.maxmake.com/Maxmakelab/software/MaxmakeLAB_v0.9.27.exe)**
+**[MaxmakeLabソフトウェアダウンロードリンク(macOS)](https://assets.maxmake.com/Maxmakelab/software/MaxmakeLAB_v0.9.27.dmg)**
+
+### 以前のバージョン（v0.9.26）
 **[MaxmakeLabソフトウェアダウンロードリンク(Windows)](https://assets.maxmake.com/Maxmakelab/software/MaxmakeLAB_v0.9.26.exe)**
 **[MaxmakeLabソフトウェアダウンロードリンク(macOS)](https://assets.maxmake.com/Maxmakelab/software/MaxmakeLAB_v0.9.26.dmg)**
 
 ### 以前のバージョン（v0.9.25）
 **[MaxmakeLabソフトウェアダウンロードリンク(Windows)](https://assets.maxmake.com/Maxmakelab/software/MaxmakeLAB_v0.9.25.exe)**
 **[MaxmakeLabソフトウェアダウンロードリンク(macOS)](https://assets.maxmake.com/Maxmakelab/software/MaxmakeLAB_v0.9.25.dmg)**
-
-### 以前のバージョン（v0.9.24）
-**[MaxmakeLabソフトウェアダウンロードリンク(Windows)](https://assets.maxmake.com/Maxmakelab/software/MaxmakeLAB_v0.9.24.exe)**
-**[MaxmakeLabソフトウェアダウンロードリンク(macOS)](https://assets.maxmake.com/Maxmakelab/software/MaxmakeLAB_v0.9.24.dmg)**
 
 > 推奨：常に最新バージョンのソフトウェアをダウンロードして、最高の機能体験と安定性を享受してください。
 {.is-info}
@@ -82,42 +82,6 @@ MaxmakeLabは、HiMillシリーズCNC機器専用に設計されたインテリ�
 
 <img src="/eng/maxmakelab/media/maxmakelab-installation/4-手动连接.webp" alt="手動でデバイスを接続" style="width: 800px; height: auto; margin-bottom: 8px; border-radius: 16px;" />
 
-<!-- ### macOS System Installation and Usage Steps
-
-#### 1. Download and install the software
-
-> 📥 **Download and Install**:
-> 
-> - Download the Mac version installer from the official website
-> - Double-click the .dmg file to open the image
-> - Drag MaxmakeLab to the Applications folder
-> - Authorization required in system preferences during first run
-
-#### 2. Open the software
-
-> 🚀 **Start Software**:
-> 
-> - Open MaxmakeLab from Launchpad or Applications folder
-> - If security prompt appears, hold Control key and click to select "Open"
-> - Wait for software to fully load
-
-#### 3. Click auto-connect to find device, and click return to zero after connection
-
-> 🔌 **Device Connection**:
-> 
-> - Click the "Auto Connect" button
-> - Wait for software to search for devices
-> - After successful connection, click "Return to Zero" operation
-> - Confirm device status is normal
-
-#### 4. You can also select device and manually select serial port to connect
-
-> ⚙️ **Manual Connection**:
-> 
-> - Select your device from the device list
-> - Manually enter or select the serial port number
-> - Click the connect button to establish connection
-> - Verify connection status -->
 
 ## ⚠️ 重要な注意事項
 
