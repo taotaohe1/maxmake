@@ -33,31 +33,29 @@ MaxmakeLab是一款专为HiMill系列CNC设备设计的智能控制软件，提�
 ## 📥 软件下载
 您可以通过以下链接下载MaxmakeLab软件，根据您的操作系统和需要选择相应版本：
 
-> ℹ️ **0.9.27软件版本更新内容**：
-> 1. 添加轮廓铣桥功能
-> 2. 添加铅笔绘图功能
-> 3. 修复文字编辑相关问题
-> 4. 优化刀具路径区域相关功能
-> 5. 优化仿真相关功能
-> 6. 添加可变描边功能
-> 7. 添加 V 型刀具路径生成
-> 8. 添加钻孔刀具路径生成：目前仅支持一次钻到底，尚未支持啄钻
-> 9. 修复平面铣刀具路径相关问题
+> ℹ️ **0.9.28软件版本更新内容**：
+> 1. 调整并优化文字面板功能
+> 2. 添加图元相对于幅面的捕捉功能
+> 3. 添加材料测试功能
+> 4. 添加多页面功能
+> 5. 添加图元设计树功能
+> 6. 修复 HiMill 通过 WiFi 连接后探测并设置零点的问题
+> 7. 优化 V 型刀具路径计算
 > 
 > 有任何软件问题，可在Discord软件反馈专区内联系我们。我们会积极参考大家的建议并及时修复问题：[Discord](https://discord.gg/u9XkszV3Mj)
 > {.is-info}
 
-### 最新版本 (v0.9.27)
+### 最新版本 (v0.9.28)
+**[MaxmakeLab 软件下载链接(Windows)](https://assets.maxmake.com/Maxmakelab/software/MaxmakeLAB_v0.9.28.exe)**
+**[MaxmakeLab 软件下载链接(macOS)](https://assets.maxmake.com/Maxmakelab/software/MaxmakeLAB_v0.9.28.dmg)**
+
+### 历史版本 (v0.9.27)
 **[MaxmakeLab 软件下载链接(Windows)](https://assets.maxmake.com/Maxmakelab/software/MaxmakeLAB_v0.9.27.exe)**
 **[MaxmakeLab 软件下载链接(macOS)](https://assets.maxmake.com/Maxmakelab/software/MaxmakeLAB_v0.9.27.dmg)**
 
 ### 历史版本 (v0.9.26)
 **[MaxmakeLab 软件下载链接(Windows)](https://assets.maxmake.com/Maxmakelab/software/MaxmakeLAB_v0.9.26.exe)**
 **[MaxmakeLab 软件下载链接(macOS)](https://assets.maxmake.com/Maxmakelab/software/MaxmakeLAB_v0.9.26.dmg)**
-
-### 历史版本 (v0.9.25)
-**[MaxmakeLab 软件下载链接(Windows)](https://assets.maxmake.com/Maxmakelab/software/MaxmakeLAB_v0.9.25.exe)**
-**[MaxmakeLab 软件下载链接(macOS)](https://assets.maxmake.com/Maxmakelab/software/MaxmakeLAB_v0.9.25.dmg)**
 
 > 建议：请始终下载最新版本的软件，以获得最佳的功能体验和稳定性。
 {.is-info}
