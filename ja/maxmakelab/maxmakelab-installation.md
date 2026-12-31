@@ -33,29 +33,27 @@ MaxmakeLabは、HiMillシリーズCNC機器専用に設計されたインテリ�
 ## 📥 ソフトウェアのダウンロード
 以下のリンクからMaxmakeLabソフトウェアをダウンロードすることができます。お使いのオペレーティングシステムとニーズに応じて適切なバージョンを選択してください：
 
-> ℹ️ **バージョン0.9.28更新内容**：
-> 1. テキストパネル機能を調整・最適化
-> 2. 図形を素材面に対してスナップする機能を追加
-> 3. 材料テスト機能を追加
-> 4. マルチページ機能を追加
-> 5. 図形デザインツリー機能を追加
-> 6. HiMillをWiFiで接続後、プロービングして原点を設定する問題を修正
-> 7. V字彫りツールパスの計算を最適化
+> ℹ️ **バージョン0.9.29更新内容**：
+> 1. 回転軸のツールパス生成とシミュレーションを追加し、操作フローを最適化
+> 2. GCodeの回転軸パスのレンダリングを追加
+> 3. インポート機能がSTLモデルに対応し、STLモデルのレリーフ加工にも対応
+> 4. 角丸長方形に複数の角丸スタイルと、個別の角丸設定を追加
+> 5. 工具交換後にCNCツールパスがXY原点へ移動する動作を最適化
 > 
 > ソフトウェアの問題がある場合は、Discordのソフトウェアフィードバック専用チャンネルでお問い合わせください。皆様のご意見を積極的に参考にし、問題を速やかに修正いたします：[Discord](https://discord.gg/u9XkszV3Mj)
 > {.is-info}
 
-### 最新バージョン（v0.9.28）
+### 最新バージョン（v0.9.29）
+**[MaxmakeLabソフトウェアダウンロードリンク(Windows)](https://assets.maxmake.com/Maxmakelab/software/MaxmakeLAB_v0.9.29.exe)**
+**[MaxmakeLabソフトウェアダウンロードリンク(macOS)](https://assets.maxmake.com/Maxmakelab/software/MaxmakeLAB_v0.9.29.dmg)**
+
+### 以前のバージョン（v0.9.28）
 **[MaxmakeLabソフトウェアダウンロードリンク(Windows)](https://assets.maxmake.com/Maxmakelab/software/MaxmakeLAB_v0.9.28.exe)**
 **[MaxmakeLabソフトウェアダウンロードリンク(macOS)](https://assets.maxmake.com/Maxmakelab/software/MaxmakeLAB_v0.9.28.dmg)**
 
 ### 以前のバージョン（v0.9.27）
 **[MaxmakeLabソフトウェアダウンロードリンク(Windows)](https://assets.maxmake.com/Maxmakelab/software/MaxmakeLAB_v0.9.27.exe)**
 **[MaxmakeLabソフトウェアダウンロードリンク(macOS)](https://assets.maxmake.com/Maxmakelab/software/MaxmakeLAB_v0.9.27.dmg)**
-
-### 以前のバージョン（v0.9.26）
-**[MaxmakeLabソフトウェアダウンロードリンク(Windows)](https://assets.maxmake.com/Maxmakelab/software/MaxmakeLAB_v0.9.26.exe)**
-**[MaxmakeLabソフトウェアダウンロードリンク(macOS)](https://assets.maxmake.com/Maxmakelab/software/MaxmakeLAB_v0.9.26.dmg)**
 
 > 推奨：常に最新バージョンのソフトウェアをダウンロードして、最高の機能体験と安定性を享受してください。
 {.is-info}
